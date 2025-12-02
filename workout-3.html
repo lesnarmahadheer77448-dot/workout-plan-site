@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calisthenics Cricket Workout Notebook</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ---------- BASE UI ---------- */
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  background: #f7f9fc;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0 10px;
+  font-size: 1.6rem;
+  color: #0b3b8f;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 0 10px;
+}
+
+/* ---------- Tabs ---------- */
+.tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  padding: 8px 14px;
+  background: #dfeaff;
+  border: 1px solid #b8cafd;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.2s;
+}
+
+.tab-btn.active {
+  background: #1f4bf0;
+  color: white;
+}
+
+.tab-btn:hover {
+  background: #aac3ff;
+}
+
+/* ---------- Page Content ---------- */
+.page {
+  display: none;
+  width: 95%;
+  max-width: 900px;
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+.page.active {
+  display: block;
+}
+
+.page h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: #111827;
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th, td {
+  border: 1px solid #d5d7df;
+  padding: 8px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+th {
+  background: #1f3b8f;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.7rem;
+}
+
+td:first-child {
+  width: 40px;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ---------- Checkboxes ---------- */
+.checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* ---------- Notes / Textarea ---------- */
+textarea {
+  width: 100%;
+  height: 180px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #b1b8c6;
+  margin-top: 15px;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+/* ---------- PRINT MODE ---------- */
+@media print {
+  body {
+    background: white;
+  }
+  .tabs, .tab-btn, .subtitle {
+    display: none !important;
+  }
+  .page {
+    display: block !important;
+    box-shadow: none;
+    border-radius: 0;
+    break-after: page;
+    margin: 0;
+    width: 100%;
+    padding: 8px;
+  }
+  h1 {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+  table {
+    font-size: 0.8rem;
+  }
+  textarea {
+    border: 1px solid #ccc;
+    height: 120px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏏 Calisthenics Cricket Training — Weekly Notebook</h1>
+<p class="subtitle">
+3 days of calisthenics strength & skills (your plan) + 3 days of plyos, sprints, agility, conditioning, and 1 recovery day.
+Check off boxes, add RPE (effort 1–10) and notes each session.
+</p>
+
+<!-- -------- Navigation Tabs -------- -->
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchTab(0)">Mon – Pull</button>
+  <button class="tab-btn" onclick="switchTab(1)">Tue – Legs + Skills</button>
+  <button class="tab-btn" onclick="switchTab(2)">Wed – Conditioning</button>
+  <button class="tab-btn" onclick="switchTab(3)">Thu – Push + Core</button>
+  <button class="tab-btn" onclick="switchTab(4)">Fri – Strength + Speed</button>
+  <button class="tab-btn" onclick="switchTab(5)">Sat – Mixed / Cricket</button>
+  <button class="tab-btn" onclick="switchTab(6)">Sun – Recovery / Notes</button>
+</div>
+
+<!-- ============== MONDAY ============== -->
+<div class="page active">
+  <h2>🔥 Monday — Pull Day + Light Conditioning</h2>
+
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <!-- Your Pull Day -->
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Pull-Ups</td>
+      <td>3 × 5</td>
+      <td><a href="https://www.youtube.com/watch?v=sIvJTfGxdFo" target="_blank">▶ Athlean-X</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Scapular Pull-Ups</td>
+      <td>3 × 8</td>
+      <td><a href="https://www.youtube.com/watch?v=pE8PJsWEV7k" target="_blank">▶ FitnessFAQs</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Chin-Ups</td>
+      <td>3 × 5</td>
+      <td><a href="https://www.youtube.com/watch?v=eGo4IYlbE5g" target="_blank">▶ Athlean-X</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Australian Pull-Ups</td>
+      <td>2 × 8</td>
+      <td><a href="https://www.youtube.com/watch?v=bHO0A4ZF_Zg" target="_blank">▶ Tutorial</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Towel Row</td>
+      <td>2 × 8</td>
+      <td><a href="https://www.youtube.com/watch?v=We3m0EOe48k" target="_blank">▶ Hybrid Calisthenics</a></td>
+      <td></td><td></td>
+    </tr>
+
+    <!-- Conditioning Finisher -->
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>High Knees (in place)</td>
+      <td>8–10 × 30s / 30s rest</td>
+      <td><a href="https://www.youtube.com/watch?v=ZZZoCNMU48U" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Light finisher, don’t go all-out.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Crab Walk</td>
+      <td>4 × 20–30s</td>
+      <td><a href="https://www.youtube.com/watch?v=I-3r4cl4ahA" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Focus on hips & shoulder stability.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== TUESDAY ============== -->
+<div class="page">
+  <h2>🦵 Tuesday — Leg Day + Calisthenics Skill Day</h2>
+
+  <h3>Leg Strength</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bodyweight Squats</td>
+      <td>3 × 12</td>
+      <td><a href="https://www.youtube.com/watch?v=j9XRuBbO-To" target="_blank">▶ Calisthenics Tutorial</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Lunges</td>
+      <td>3 × 8 / leg</td>
+      <td><a href="https://www.youtube.com/watch?v=ALsbyH1JnRY" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Alternate legs, controlled step.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Glute Bridge</td>
+      <td>3 × 12</td>
+      <td><a href="https://www.youtube.com/watch?v=OUgsJ8-Vi0E" target="_blank">▶ Athlean-X</a></td>
+      <td></td><td>Squeeze glutes at top.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Calf Raises</td>
+      <td>3 × 12</td>
+      <td><a href="https://www.youtube.com/watch?v=FJ8ShAdiRnI" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Full stretch & full rise.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bulgarian Split Squats</td>
+      <td>2 × 10 / leg</td>
+      <td><a href="https://www.youtube.com/watch?v=2C-uNgKwPLE" target="_blank">▶ Athlean-X</a></td>
+      <td></td><td>Balance + depth, no rush.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Calisthenics Skill Practice</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Skill</th><th>Sets / Hold Time</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Wall Handstand Hold</td>
+      <td>2 × 25s</td>
+      <td><a href="https://www.youtube.com/watch?v=92T0u7OtepU" target="_blank">▶ Calisthenic Movement</a></td>
+      <td></td><td>Focus on straight line & breathing.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Tuck Front Lever</td>
+      <td>2 × 10s</td>
+      <td><a href="https://www.youtube.com/watch?v=lkGhntOoLNk" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Scapula engaged, no swing.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Crow Hold</td>
+      <td>2 × 20s</td>
+      <td><a href="https://www.youtube.com/watch?v=Hml31hm-Zkg" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Knees high on triceps, look forward.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Tuck Planche (lean)</td>
+      <td>2 × 10s</td>
+      <td><a href="https://www.youtube.com/watch?v=xHlDiRGRfeg" target="_blank">▶ Progression</a></td>
+      <td></td><td>Small lean, protract shoulders.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>L-Sit Practice</td>
+      <td>2 × to near-failure</td>
+      <td><a href="https://www.youtube.com/watch?v=1mlN0yuxoLE" target="_blank">▶ Calisthenics Tips</a></td>
+      <td></td><td>Knees slightly bent if needed.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Headstand Hold</td>
+      <td>2 × 25s</td>
+      <td><a href="https://www.youtube.com/watch?v=xfv_hXg0_So" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Use wall or spotter if new.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Short Agility Block (Optional)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Drill</th><th>Work / Rest</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Lateral Shuffles</td>
+      <td>4 × 20s / 20s</td>
+      <td><a href="https://www.youtube.com/watch?v=mziPKITnPeQ" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Stay low, fast feet.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>T-Change of Direction Drill</td>
+      <td>4 × one run</td>
+      <td><a href="https://www.youtube.com/watch?v=k7xUw9Sjf-c" target="_blank">▶ T-Test</a></td>
+      <td></td><td>Game-like change of direction.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== WEDNESDAY ============== -->
+<div class="page">
+  <h2>⚡ Wednesday — Conditioning, Sprints & Mobility</h2>
+
+  <h3>Cricket Conditioning / Energy System</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Drill</th><th>Volume</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>20 m Sprints</td>
+      <td>6–8 × 20m, walk back rest</td>
+      <td><a href="https://www.youtube.com/watch?v=3UlrWvA4A_g" target="_blank">▶ Sprint Start</a></td>
+      <td></td><td>Max effort, full recovery.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Shuttle Runs</td>
+      <td>6 × 20–30s on / 30–40s off</td>
+      <td><a href="https://www.youtube.com/watch?v=AxL2kj9bNBM" target="_blank">▶ Shuttle Tips</a></td>
+      <td></td><td>Touch line with hand, sharp turns.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">HIIT Core / Conditioning Circuit (2–3 rounds)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Work / Rest</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Burpees</td>
+      <td>30s / 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=JWAbhqc2Wws" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Chest to floor, smooth rhythm.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Plank Shoulder Taps</td>
+      <td>30s / 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=8F-SW8XTbE8" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Minimise hip sway.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Mountain Climbers</td>
+      <td>30s / 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=e9Nwd8ckkYA" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Drive knees fast under body.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Mobility / Cool Down (pick 3–4)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Stretch / Drill</th><th>Time</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Hip Flexor Stretch</td>
+      <td>2 × 30s / side</td>
+      <td><a href="https://www.youtube.com/watch?v=tSvmWU-0Zo0" target="_blank">▶ Hips / Bridge</a></td>
+      <td></td><td>Gently squeeze glute of back leg.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Hamstring Stretch</td>
+      <td>2 × 30s / side</td>
+      <td><a href="https://www.youtube.com/watch?v=GB__AwUznys" target="_blank">▶ Progressions</a></td>
+      <td></td><td>No bouncing, slow breathing.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Thoracic Rotation (open books)</td>
+      <td>2 × 10 / side</td>
+      <td><a href="https://www.youtube.com/watch?v=q2R16anKOnA" target="_blank">▶ Upper Back / Wrist Warm-up</a></td>
+      <td></td><td>Great after bowling / throwing.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== THURSDAY ============== -->
+<div class="page">
+  <h2>💪 Thursday — Push Day + Power + Core</h2>
+
+  <h3>Push Strength</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <!-- Your Push Day -->
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Push-Ups</td>
+      <td>3 × 10</td>
+      <td><a href="https://www.youtube.com/watch?v=Zi6c09DRGxk" target="_blank">▶ Athlean-X</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Dips (chairs / bars)</td>
+      <td>3 × 8</td>
+      <td><a href="https://www.youtube.com/watch?v=2z8JmcrW-As" target="_blank">▶ Parallel Dip</a></td>
+      <td></td><td>Keep shoulders down & back.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Incline Push-Ups</td>
+      <td>3 × 12</td>
+      <td><a href="https://www.youtube.com/watch?v=4t0H2H5PjqQ" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Use table/bench/wall as needed.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Pike Push-Ups</td>
+      <td>3 × 8</td>
+      <td><a href="https://www.youtube.com/watch?v=Ajna6AxQdtw" target="_blank">▶ Calisthenic Movement</a></td>
+      <td></td><td>Focus on vertical torso.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Diamond Push-Ups</td>
+      <td>3 × 5</td>
+      <td><a href="https://www.youtube.com/watch?v=J0DnG1_S92I" target="_blank">▶ Triceps Focus</a></td>
+      <td></td><td>Elbows tight, slow eccentric.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bench / Chair Tricep Dips</td>
+      <td>3 × 12</td>
+      <td><a href="https://www.youtube.com/watch?v=0326dy_-CzM" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Don’t drop shoulders too low.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Explosive Power (Upper Body)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Drill</th><th>Sets / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Plyometric Push-Ups</td>
+      <td>3 × 5</td>
+      <td><a href="https://www.youtube.com/watch?v=UyTR2EjTAXU" target="_blank">▶ Explosive Push-Up</a></td>
+      <td></td><td>Explode up, soft landing.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Rotational “Med Ball” Throws (no ball)</td>
+      <td>3 × 8 / side</td>
+      <td><a href="https://www.youtube.com/watch?v=OK8t0Fh6fdA" target="_blank">▶ Rotational Power</a></td>
+      <td></td><td>Imagine powerful throw, full hip turn.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Core Finisher</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets / Time</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>In & Outs</td>
+      <td>3 × 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=rPoyHmwRzqE" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Balance on hips, chest tall.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Leg Raises</td>
+      <td>3 × 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=Wp4BlxcFTkE" target="_blank">▶ Leg Raises</a></td>
+      <td></td><td>Lower with control, no swing.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bicycle Crunches</td>
+      <td>3 × 25</td>
+      <td><a href="https://www.youtube.com/watch?v=1we3bh9uhqY" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Slow, full twist, no neck pull.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Mountain Climbers</td>
+      <td>3 × 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=e9Nwd8ckkYA" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Keep shoulders over hands.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Hollow Body Hold</td>
+      <td>2 × 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=014nAtTPTFo" target="_blank">▶ Hollow Hold</a></td>
+      <td></td><td>Lower back pressed into floor.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== FRIDAY ============== -->
+<div class="page">
+  <h2>🏃 Friday — Athletic Strength, Unilateral Work & Speed</h2>
+
+  <h3>Unilateral Strength (Lower Body)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Reverse Lunge</td>
+      <td>4 × 8–10 / leg</td>
+      <td><a href="https://www.youtube.com/watch?v=yeTIkpDYd7o" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Step back softly, upright torso.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Single-Leg RDL (bodyweight)</td>
+      <td>3 × 8–10 / leg</td>
+      <td><a href="https://www.youtube.com/watch?v=ulipSeeb5B0" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Hinge at hip, slight knee bend.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Step-Down (from step)</td>
+      <td>2 × 10 / leg</td>
+      <td><a href="https://www.youtube.com/watch?v=0n0T8Q_BSeg" target="_blank">▶ Step-Down</a></td>
+      <td></td><td>Control the lowering, knee track.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Explosive Calf Raises</td>
+      <td>3 × 15</td>
+      <td><a href="https://www.youtube.com/watch?v=dacEig76v7M" target="_blank">▶ Calf Power</a></td>
+      <td></td><td>Quick up, pause, controlled down.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Speed & Agility</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Drill</th><th>Volume</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>10–20 m Acceleration Sprints</td>
+      <td>5–6 × 10–20m</td>
+      <td><a href="https://www.youtube.com/watch?v=sbWCVhmOrc8" target="_blank">▶ Sprint Start Drills</a></td>
+      <td></td><td>Explode from first step.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Lateral Shuffle → Forward Sprint</td>
+      <td>4 × 10s shuffle + 10m sprint</td>
+      <td><a href="https://www.youtube.com/watch?v=SDEKG4epIik" target="_blank">▶ Shuffle Drill</a></td>
+      <td></td><td>Think about cutting angles like in fielding.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>T-Test / 5-10-5 Agility</td>
+      <td>3–4 × one full run</td>
+      <td><a href="https://www.youtube.com/watch?v=k7xUw9Sjf-c" target="_blank">▶ NSCA T-Test</a></td>
+      <td></td><td>Max speed but clean footwork.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== SATURDAY ============== -->
+<div class="page">
+  <h2>🔥 Saturday — Mixed Conditioning + Cricket Simulation</h2>
+
+  <h3>Conditioning Circuit (2–4 rounds)</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Work / Rest</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Skater Hops</td>
+      <td>40s / 20s</td>
+      <td><a href="https://www.youtube.com/watch?v=9_jLW6VkU8A" target="_blank">▶ Skater Hops</a></td>
+      <td></td><td>Stick the landing, then jump back.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Burpees</td>
+      <td>40s / 20s</td>
+      <td><a href="https://www.youtube.com/watch?v=JWAbhqc2Wws" target="_blank">▶ Tutorial</a></td>
+      <td></td><td>Match-intensity style effort.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Fast Feet + Sprawl</td>
+      <td>30s fast feet + random sprawls</td>
+      <td><a href="https://www.youtube.com/watch?v=RSoo78V84YY" target="_blank">▶ Conditioning Idea</a></td>
+      <td></td><td>Great for fielding reactions.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Shuttle Runs</td>
+      <td>30s / 30s</td>
+      <td><a href="https://www.youtube.com/watch?v=AxL2kj9bNBM" target="_blank">▶ Shuttle Tips</a></td>
+      <td></td><td>Short, sharp turns like quick singles.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bear Crawl</td>
+      <td>20–30s</td>
+      <td><a href="https://www.youtube.com/watch?v=vIb3_6Qvt64" target="_blank">▶ Bear Crawl</a></td>
+      <td></td><td>Core tight, knees close to ground.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:16px;">Cricket-Specific Work</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Drill</th><th>Time / Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Shadow Batting (footwork + shots)</td>
+      <td>8–12 min</td>
+      <td><a href="https://www.youtube.com/watch?v=EFjyAuFO5Ek" target="_blank">▶ Shadow Batting</a></td>
+      <td></td><td>Visualise bowlers & shot selection.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Fielding Drills (throws & catches)</td>
+      <td>10–15 min</td>
+      <td><a href="https://www.youtube.com/watch?v=0RXhA9ME2Gw" target="_blank">▶ Fielding Drills</a></td>
+      <td></td><td>Work on quick pickups + accurate throws.</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ============== SUNDAY ============== -->
+<div class="page">
+  <h2>🧊 Sunday — Recovery, Mobility & Weekly Notes</h2>
+
+  <table>
+    <tr>
+      <th>Done</th><th>Activity</th><th>Duration</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Easy Walk / Light Cycle</td>
+      <td>20–30 min</td>
+      <td>Keep heart rate low, just move.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Full-Body Stretch / Yoga</td>
+      <td>10–20 min</td>
+      <td>Pick areas that feel tight from the week.</td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Breathing (4–7–8 or box breathing)</td>
+      <td>5–10 min</td>
+      <td>Use to relax before sleep.</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:18px;">Weekly Reflection</h3>
+  <textarea placeholder="Write about performance, soreness, what felt powerful, what felt slow, and what you’ll adjust next week."></textarea>
+</div>
+
+<script>
+function switchTab(index) {
+  const pages = document.querySelectorAll(".page");
+  const buttons = document.querySelectorAll(".tab-btn");
+  pages.forEach((p, i) => p.classList.toggle("active", i === index));
+  buttons.forEach((b, i) => b.classList.toggle("active", i === index));
+}
+</script>
+
+</body>
+</html>
